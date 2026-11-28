@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-11-28T13:00:12.828Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/46147390923
+Started: 2026-11-28T22:00:12.515Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/46194387409
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -74,9 +74,9 @@ Repository: zhaosiqi9/DeepTutor
 Upstream: HKUDS/DeepTutor
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream c929888e783b)
-UP-TO-DATE: master (upstream c929888e783b)
-SYNCED: dev (merge_type=fast-forward, upstream df2d6f0b0be7)
+SYNCED: main (merge_type=fast-forward, upstream 122cd9846e69)
+UP-TO-DATE: master (upstream 122cd9846e69)
+SYNCED: dev (merge_type=fast-forward, upstream 02b94669c78c)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -194,7 +194,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream ea3de627753c)
+SYNCED: main (merge_type=fast-forward, upstream a0bef8086d87)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -315,8 +315,8 @@ Upstream: code-yeongyu/oh-my-openagent
 Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream 8dbccd12842f)
-SYNCED: dev (merge_type=fast-forward, upstream 97bba5523e0a)
+SYNCED: master (merge_type=fast-forward, upstream 9a287b09b5e9)
+SYNCED: dev (merge_type=fast-forward, upstream 959fbeeae875)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 2ea7d6c41b30)
+SYNCED: main (merge_type=merge, upstream 633bef2e69dc)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 0c7ebd68c481)
-UP-TO-DATE: master (upstream 0c7ebd68c481)
+SYNCED: main (merge_type=fast-forward, upstream 295bdfaf73d4)
+UP-TO-DATE: master (upstream 295bdfaf73d4)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -525,7 +525,7 @@ Upstream: ruanyf/weekly
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream 53979fafe689)
+SYNCED: master (merge_type=fast-forward, upstream a9e53069f748)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -534,8 +534,8 @@ Repository: zhaosiqi9/Windows-MCP
 Upstream: CursorTouch/Windows-MCP
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 58fe9709906b)
-UP-TO-DATE: master (upstream 58fe9709906b)
+SYNCED: main (merge_type=fast-forward, upstream c06a7e08a945)
+UP-TO-DATE: master (upstream c06a7e08a945)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 3
+Branches synced: 9
 Branches created: 0
-Branches up-to-date: 95
+Branches up-to-date: 89
 Branch conflicts: 11
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/dsh-free-search@master (diverged; manual resolution required)
@@ -665,5 +665,5 @@ Branch conflicts: 11
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 81
 Branches failed: 0
-Finished: 2026-11-28T13:02:12.267Z
+Finished: 2026-11-28T22:01:56.223Z
 ================================================================
