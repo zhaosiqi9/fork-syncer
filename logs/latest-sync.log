@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-01T10:00:19.835Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/46622148555
+Started: 2026-12-01T11:00:16.025Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/46632137669
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -76,7 +76,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 122cd9846e69)
 UP-TO-DATE: master (upstream 122cd9846e69)
-SYNCED: dev (merge_type=fast-forward, upstream 318619e7139f)
+UP-TO-DATE: dev (upstream 318619e7139f)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -194,7 +194,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream a18ddfe6f96b)
+UP-TO-DATE: main (upstream a18ddfe6f96b)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -234,8 +234,8 @@ Repository: zhaosiqi9/linkandroid
 Upstream: modstart-lib/linkandroid
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 68699b2506e5)
-UP-TO-DATE: master (upstream 68699b2506e5)
+SYNCED: main (merge_type=fast-forward, upstream d5eb6bce8eb5)
+UP-TO-DATE: master (upstream d5eb6bce8eb5)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream ff5b75ca226d)
-SYNCED: dev (merge_type=fast-forward, upstream 0eea25f7ccfe)
+SYNCED: dev (merge_type=fast-forward, upstream 3b99d27a8cf9)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 5f782e9c5dfd)
+SYNCED: main (merge_type=merge, upstream 92bf9354fe69)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -344,8 +344,8 @@ Repository: zhaosiqi9/pebrel
 Upstream: Kuddev/pebrel
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream db5f81d0e9e6)
-UP-TO-DATE: master (upstream db5f81d0e9e6)
+SYNCED: main (merge_type=fast-forward, upstream 19440323d599)
+UP-TO-DATE: master (upstream 19440323d599)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -665,5 +665,5 @@ Branch conflicts: 11
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 81
 Branches failed: 0
-Finished: 2026-12-01T10:03:13.698Z
+Finished: 2026-12-01T11:02:25.523Z
 ================================================================
