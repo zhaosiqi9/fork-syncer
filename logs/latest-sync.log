@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-02T03:00:15.506Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/46799273367
+Started: 2026-12-02T04:00:16.293Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/46806653686
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -76,7 +76,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 122cd9846e69)
 UP-TO-DATE: master (upstream 122cd9846e69)
-SYNCED: dev (merge_type=fast-forward, upstream 63ef9b7c2c63)
+UP-TO-DATE: dev (upstream 63ef9b7c2c63)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -234,7 +234,7 @@ Repository: zhaosiqi9/linkandroid
 Upstream: modstart-lib/linkandroid
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream f5fe7c1df39e)
+UP-TO-DATE: main (upstream f5fe7c1df39e)
 UP-TO-DATE: master (upstream f5fe7c1df39e)
 SKIP: dev (not present upstream)
 
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream ff5b75ca226d)
-SYNCED: dev (merge_type=fast-forward, upstream 9a4658eb577f)
+UP-TO-DATE: dev (upstream 9a4658eb577f)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream cb887dad8040)
+SYNCED: main (merge_type=merge, upstream fba7705acffa)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream fcac9c09d73a)
-UP-TO-DATE: master (upstream fcac9c09d73a)
+SYNCED: main (merge_type=fast-forward, upstream 3e2560349674)
+UP-TO-DATE: master (upstream 3e2560349674)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 5
+Branches synced: 2
 Branches created: 0
-Branches up-to-date: 93
+Branches up-to-date: 96
 Branch conflicts: 11
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/dsh-free-search@master (diverged; manual resolution required)
@@ -665,5 +665,5 @@ Branch conflicts: 11
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 81
 Branches failed: 0
-Finished: 2026-12-02T03:02:28.139Z
+Finished: 2026-12-02T04:02:14.192Z
 ================================================================
