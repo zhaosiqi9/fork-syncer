@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-03T06:00:14.385Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/47046694617
+Started: 2026-12-03T07:00:16.023Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/47054365076
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 5432d7f28813)
+SYNCED: main (merge_type=merge, upstream 00aef16862bd)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream b80a7714497d)
-UP-TO-DATE: master (upstream b80a7714497d)
+SYNCED: main (merge_type=fast-forward, upstream 3efef0785961)
+CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -445,7 +445,7 @@ Upstream: xinggaoya/sing-box-windows
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream b24e499333fa)
+UP-TO-DATE: master (upstream b24e499333fa)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -648,10 +648,10 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 3
+Branches synced: 2
 Branches created: 0
 Branches up-to-date: 94
-Branch conflicts: 12
+Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/dsh-free-search@master (diverged; manual resolution required)
   - zhaosiqi9/edgetunnel@main (diverged; manual resolution required)
@@ -659,6 +659,7 @@ Branch conflicts: 12
   - zhaosiqi9/halo@master (diverged; manual resolution required)
   - zhaosiqi9/MusicFree@dev (diverged; manual resolution required)
   - zhaosiqi9/openidea@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
+  - zhaosiqi9/rea@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
   - zhaosiqi9/warm-flow@master (diverged; manual resolution required)
   - zhaosiqi9/workbuddy2api@master (diverged; manual resolution required)
   - zhaosiqi9/workbuddy2api-panel@main (diverged; manual resolution required)
@@ -666,5 +667,5 @@ Branch conflicts: 12
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 81
 Branches failed: 0
-Finished: 2026-12-03T06:02:27.476Z
+Finished: 2026-12-03T07:02:34.950Z
 ================================================================
