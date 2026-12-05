@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-05T02:00:12.400Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/47464829320
+Started: 2026-12-05T03:00:11.626Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/47470739257
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream ff1bcffd28a3)
-UP-TO-DATE: dev (upstream f626b59151a9)
+SYNCED: dev (merge_type=fast-forward, upstream 90bf8158723f)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 9f63ea75fe12)
+SYNCED: main (merge_type=merge, upstream ef986fbecaea)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 92c1a577fe7e)
-UP-TO-DATE: master (upstream 92c1a577fe7e)
+SYNCED: main (merge_type=fast-forward, upstream d17c2d5b25d7)
+UP-TO-DATE: master (upstream d17c2d5b25d7)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 2
+Branches synced: 3
 Branches created: 0
-Branches up-to-date: 93
+Branches up-to-date: 92
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-05T02:02:02.437Z
+Finished: 2026-12-05T03:01:54.727Z
 ================================================================
