@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-07T00:00:16.179Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/47719497605
+Started: 2026-12-07T01:00:12.290Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/47726080796
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream f266518aa656)
-SYNCED: dev (merge_type=fast-forward, upstream 1d78311948d9)
+SYNCED: dev (merge_type=fast-forward, upstream 5c515d86d133)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream df1af8440873)
+SYNCED: main (merge_type=merge, upstream c82714c26687)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 10ed3fde0869)
-UP-TO-DATE: master (upstream 10ed3fde0869)
+SYNCED: main (merge_type=fast-forward, upstream 46c1fe25a2f9)
+UP-TO-DATE: master (upstream 46c1fe25a2f9)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -574,7 +574,7 @@ Repository: zhaosiqi9/workbuddy2api-panel2
 Upstream: misakano7545/workbuddy2api-panel
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream b519cebea9cb)
+UP-TO-DATE: main (upstream b519cebea9cb)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -631,7 +631,6 @@ SKIP: dev (not present upstream)
 ================================================================
 Repository: zhaosiqi9/ZeroLaunch-rs
 ================================================================
-RETRY: getRepo zhaosiqi9/ZeroLaunch-rs failed (HTTP 502 Server Error); attempt 1/3, retrying in 2000ms
 Upstream: ghost-him/ZeroLaunch-rs
 Default branch: main
 Candidate branches: main, master, dev
@@ -668,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-07T00:02:11.270Z
+Finished: 2026-12-07T01:01:54.191Z
 ================================================================
