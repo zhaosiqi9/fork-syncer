@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-07T05:00:13.289Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/47753093817
+Started: 2026-12-07T06:00:13.456Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/47760380093
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -194,7 +194,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream d10fde6c8925)
+SYNCED: main (merge_type=fast-forward, upstream 0dfa9cffe37d)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 6daa96071f62)
+SYNCED: main (merge_type=merge, upstream 177030cff2a2)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 19181cd318b1)
-UP-TO-DATE: master (upstream 19181cd318b1)
+SYNCED: main (merge_type=fast-forward, upstream bc9ca0a22c9b)
+UP-TO-DATE: master (upstream bc9ca0a22c9b)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -485,6 +485,7 @@ Upstream: myfanhua/turb-gpt-free-register
 Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 96795bce9d4f)
+RETRY: getBranch zhaosiqi9/turb-gpt-free-register@master failed (HTTP 502 Server Error); attempt 1/3, retrying in 2000ms
 UP-TO-DATE: master (upstream 96795bce9d4f)
 SKIP: dev (not present upstream)
 
@@ -667,5 +668,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-07T05:01:58.958Z
+Finished: 2026-12-07T06:02:26.160Z
 ================================================================
