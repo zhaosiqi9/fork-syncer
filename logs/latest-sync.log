@@ -1,10 +1,10 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-09T07:00:13.033Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48248246734
+Started: 2026-12-09T08:00:14.282Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48256794962
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
-Discovered repositories: 78
+Discovered repositories: 79
 Forks found: 63
 
 ================================================================
@@ -194,7 +194,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 1f074391d06f)
+SYNCED: main (merge_type=fast-forward, upstream acfa28c0f23a)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream f266518aa656)
-SYNCED: dev (merge_type=fast-forward, upstream adeece78418a)
+UP-TO-DATE: dev (upstream adeece78418a)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream d8f1fd3fedce)
+SYNCED: main (merge_type=merge, upstream ae03f79e7b3a)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 6df6070bf005)
-UP-TO-DATE: master (upstream 6df6070bf005)
+SYNCED: main (merge_type=fast-forward, upstream 7d5d0edc2263)
+UP-TO-DATE: master (upstream 7d5d0edc2263)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -491,7 +491,6 @@ SKIP: dev (not present upstream)
 ================================================================
 Repository: zhaosiqi9/turbo
 ================================================================
-RETRY: getRepo zhaosiqi9/turbo failed (HTTP 500 fetch failed); attempt 1/3, retrying in 2000ms
 Upstream: didi/turbo
 Default branch: master
 Candidate branches: main, master, dev
@@ -642,7 +641,7 @@ SKIP: dev (not present upstream)
 ================================================================
 SYNC SUMMARY
 ================================================================
-Repositories discovered: 78
+Repositories discovered: 79
 Forks found: 63
 Processed: 63
 Archived: 0
@@ -668,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 83
 Branches failed: 0
-Finished: 2026-12-09T07:02:53.247Z
+Finished: 2026-12-09T08:02:07.940Z
 ================================================================
