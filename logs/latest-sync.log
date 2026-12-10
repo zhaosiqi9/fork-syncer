@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-10T08:00:13.616Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48500517797
+Started: 2026-12-10T09:00:17.722Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48510023934
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -76,7 +76,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 9fb92e0e84b9)
 UP-TO-DATE: master (upstream 9fb92e0e84b9)
-UP-TO-DATE: dev (upstream 9fb92e0e84b9)
+SYNCED: dev (merge_type=fast-forward, upstream c7aa465083cc)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -194,7 +194,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 9047a9e69003)
+UP-TO-DATE: main (upstream 9047a9e69003)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -234,7 +234,7 @@ Repository: zhaosiqi9/linkandroid
 Upstream: modstart-lib/linkandroid
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream f391d1e9e782)
+UP-TO-DATE: main (upstream f391d1e9e782)
 UP-TO-DATE: master (upstream f391d1e9e782)
 SKIP: dev (not present upstream)
 
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream f266518aa656)
-SYNCED: dev (merge_type=fast-forward, upstream 6775221a5507)
+SYNCED: dev (merge_type=fast-forward, upstream 3089ad8cfb4c)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 61399a30f69b)
+SYNCED: main (merge_type=merge, upstream 40446dab3589)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -344,8 +344,8 @@ Repository: zhaosiqi9/pebrel
 Upstream: Kuddev/pebrel
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 20f168bdab57)
-UP-TO-DATE: master (upstream 20f168bdab57)
+SYNCED: main (merge_type=fast-forward, upstream c6b91add9476)
+UP-TO-DATE: master (upstream c6b91add9476)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream eedb42b526fd)
-UP-TO-DATE: master (upstream eedb42b526fd)
+SYNCED: main (merge_type=fast-forward, upstream 0aacf47e07f0)
+UP-TO-DATE: master (upstream 0aacf47e07f0)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -534,8 +534,8 @@ Repository: zhaosiqi9/Windows-MCP
 Upstream: CursorTouch/Windows-MCP
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 2c1c2acaf9ff)
-UP-TO-DATE: master (upstream 2c1c2acaf9ff)
+SYNCED: main (merge_type=fast-forward, upstream c6ac82065379)
+UP-TO-DATE: master (upstream c6ac82065379)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -634,7 +634,7 @@ Repository: zhaosiqi9/ZeroLaunch-rs
 Upstream: ghost-him/ZeroLaunch-rs
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 98c2fc604e82)
+UP-TO-DATE: main (upstream 98c2fc604e82)
 UP-TO-DATE: master (upstream 98c2fc604e82)
 SKIP: dev (not present upstream)
 
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 7
+Branches synced: 6
 Branches created: 0
-Branches up-to-date: 87
+Branches up-to-date: 88
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 83
 Branches failed: 0
-Finished: 2026-12-10T08:02:05.265Z
+Finished: 2026-12-10T09:02:15.492Z
 ================================================================
