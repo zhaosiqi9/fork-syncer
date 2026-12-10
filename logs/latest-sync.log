@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-10T12:00:15.139Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48541020943
+Started: 2026-12-10T13:00:13.462Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48551462455
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -20,8 +20,6 @@ SKIP: dev (not present upstream)
 ================================================================
 Repository: zhaosiqi9/book_basic
 ================================================================
-RETRY: getRepo zhaosiqi9/book_basic failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 1/3, retrying in 2000ms
-RETRY: getRepo zhaosiqi9/book_basic failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 2/3, retrying in 4000ms
 Upstream: 3masterplus/book
 Default branch: master
 Candidate branches: main, master, dev
@@ -32,8 +30,6 @@ SKIP: dev (not present upstream)
 ================================================================
 Repository: zhaosiqi9/byrwiki
 ================================================================
-RETRY: getRepo zhaosiqi9/byrwiki failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 1/3, retrying in 2000ms
-RETRY: getRepo zhaosiqi9/byrwiki failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 2/3, retrying in 4000ms
 Upstream: byrwiki/byrwiki
 Default branch: master
 Candidate branches: main, master, dev
@@ -80,14 +76,17 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 9fb92e0e84b9)
 UP-TO-DATE: master (upstream 9fb92e0e84b9)
-UP-TO-DATE: dev (upstream c7aa465083cc)
+SYNCED: dev (merge_type=fast-forward, upstream fba4309e7322)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
 ================================================================
-RETRY: getRepo zhaosiqi9/DiPlay failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 1/3, retrying in 2000ms
-RETRY: getRepo zhaosiqi9/DiPlay failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 2/3, retrying in 4000ms
-FAILED: cannot fetch repository detail: HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.
+Upstream: shihabal3amri/DiPlay
+Default branch: main
+Candidate branches: main, master, dev
+CONFLICT: main (diverged; manual resolution required)
+CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
+SKIP: dev (not present upstream)
 
 ================================================================
 Repository: zhaosiqi9/doubao2api
@@ -317,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream f266518aa656)
-SYNCED: dev (merge_type=fast-forward, upstream 5428ad52b3e1)
+SYNCED: dev (merge_type=fast-forward, upstream f1af4b605d2a)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -335,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream c4d165d19f58)
+SYNCED: main (merge_type=merge, upstream 1bf176841aa8)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -355,8 +354,8 @@ Repository: zhaosiqi9/ponytail
 Upstream: DietrichGebert/ponytail
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream f8fbfb1044dc)
-UP-TO-DATE: master (upstream f8fbfb1044dc)
+SYNCED: main (merge_type=fast-forward, upstream 5ddd8bd72520)
+UP-TO-DATE: master (upstream 5ddd8bd72520)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -385,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream cb80b21081d6)
-UP-TO-DATE: master (upstream cb80b21081d6)
+SYNCED: main (merge_type=fast-forward, upstream a3bca899a178)
+UP-TO-DATE: master (upstream a3bca899a178)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -575,7 +574,7 @@ Repository: zhaosiqi9/workbuddy2api-panel2
 Upstream: misakano7545/workbuddy2api-panel
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream eab03247fae7)
+UP-TO-DATE: main (upstream eab03247fae7)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -648,12 +647,14 @@ Processed: 63
 Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
-Repository failed: 1
+Repository failed: 0
 Branches synced: 5
 Branches created: 0
 Branches up-to-date: 89
-Branch conflicts: 11
+Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
+  - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
+  - zhaosiqi9/DiPlay@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
   - zhaosiqi9/dsh-free-search@master (diverged; manual resolution required)
   - zhaosiqi9/edgetunnel@main (diverged; manual resolution required)
   - zhaosiqi9/edgetunnel@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
@@ -664,7 +665,7 @@ Branch conflicts: 11
   - zhaosiqi9/workbuddy2api-panel@main (diverged; manual resolution required)
   - zhaosiqi9/workbuddy2api-panel@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
-Branches skipped: 82
+Branches skipped: 83
 Branches failed: 0
-Finished: 2026-12-10T12:04:10.750Z
+Finished: 2026-12-10T13:02:53.228Z
 ================================================================
