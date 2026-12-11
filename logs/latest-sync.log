@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-11T06:00:13.357Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48724861478
+Started: 2026-12-11T07:00:16.717Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48732715473
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream f266518aa656)
-SYNCED: dev (merge_type=fast-forward, upstream f6d1709e4e80)
+SYNCED: dev (merge_type=fast-forward, upstream a66d3b29376a)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 7028b8a91efd)
+SYNCED: main (merge_type=merge, upstream 5986bf0eca28)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 7cebf0adea4e)
-UP-TO-DATE: master (upstream 7cebf0adea4e)
+SYNCED: main (merge_type=fast-forward, upstream d37181daf9de)
+UP-TO-DATE: master (upstream d37181daf9de)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -445,7 +445,7 @@ Upstream: xinggaoya/sing-box-windows
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 84c2a9e6aae4)
+UP-TO-DATE: master (upstream 84c2a9e6aae4)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -484,8 +484,8 @@ Repository: zhaosiqi9/turb-gpt-free-register
 Upstream: myfanhua/turb-gpt-free-register
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 96795bce9d4f)
-UP-TO-DATE: master (upstream 96795bce9d4f)
+SYNCED: main (merge_type=fast-forward, upstream b03e30bc946e)
+UP-TO-DATE: master (upstream b03e30bc946e)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 83
 Branches failed: 0
-Finished: 2026-12-11T06:02:22.098Z
+Finished: 2026-12-11T07:02:38.919Z
 ================================================================
