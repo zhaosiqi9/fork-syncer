@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-11T22:00:21.695Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48884696817
+Started: 2026-12-11T23:00:12.819Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48894019823
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -34,7 +34,7 @@ Upstream: byrwiki/byrwiki
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 6b92ec137f3f)
+UP-TO-DATE: master (upstream 6b92ec137f3f)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -76,7 +76,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 9fb92e0e84b9)
 UP-TO-DATE: master (upstream 9fb92e0e84b9)
-SYNCED: dev (merge_type=fast-forward, upstream 12545aeaadde)
+UP-TO-DATE: dev (upstream 12545aeaadde)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -194,7 +194,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 822e106e4bc2)
+UP-TO-DATE: main (upstream 822e106e4bc2)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -285,7 +285,7 @@ Upstream: maotoumao/MusicFree
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 831d6eda5ae2)
+UP-TO-DATE: master (upstream 831d6eda5ae2)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream 2ea7f380172d)
-SYNCED: dev (merge_type=fast-forward, upstream b51b4a710c2a)
+UP-TO-DATE: dev (upstream b51b4a710c2a)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 7e796430f008)
+UP-TO-DATE: main (upstream 7e796430f008)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 15abe069dc9c)
-UP-TO-DATE: master (upstream 15abe069dc9c)
+SYNCED: main (merge_type=fast-forward, upstream ffcf8a9356db)
+UP-TO-DATE: master (upstream ffcf8a9356db)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -445,7 +445,7 @@ Upstream: xinggaoya/sing-box-windows
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 7c1207e8b7d3)
+UP-TO-DATE: master (upstream 7c1207e8b7d3)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 8
+Branches synced: 1
 Branches created: 0
-Branches up-to-date: 86
+Branches up-to-date: 93
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 83
 Branches failed: 0
-Finished: 2026-12-11T22:02:49.238Z
+Finished: 2026-12-11T23:02:19.296Z
 ================================================================
