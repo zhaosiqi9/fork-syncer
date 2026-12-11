@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-11T09:00:14.391Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48749916287
+Started: 2026-12-11T10:00:13.488Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/48759410241
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -194,7 +194,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream e6e5d65204c6)
+SYNCED: main (merge_type=fast-forward, upstream 4432d825c1f1)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream f266518aa656)
-SYNCED: dev (merge_type=fast-forward, upstream a2449ec47d6e)
+SYNCED: dev (merge_type=fast-forward, upstream bbeb979cf0e7)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream f24227e314c5)
+SYNCED: main (merge_type=merge, upstream 8a7219fa47a7)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream e1606c3f9694)
-UP-TO-DATE: master (upstream e1606c3f9694)
+SYNCED: main (merge_type=fast-forward, upstream 13d7b68f29d3)
+UP-TO-DATE: master (upstream 13d7b68f29d3)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -445,7 +445,7 @@ Upstream: xinggaoya/sing-box-windows
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 96c29bdbf09a)
+UP-TO-DATE: master (upstream 96c29bdbf09a)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 83
 Branches failed: 0
-Finished: 2026-12-11T09:02:29.242Z
+Finished: 2026-12-11T10:02:15.145Z
 ================================================================
