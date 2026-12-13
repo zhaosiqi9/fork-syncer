@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-12T23:00:11.976Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/49037531803
+Started: 2026-12-13T00:00:11.610Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/49043191303
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -76,7 +76,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 9fb92e0e84b9)
 UP-TO-DATE: master (upstream 9fb92e0e84b9)
-SYNCED: dev (merge_type=fast-forward, upstream 3e969ea2190e)
+SYNCED: dev (merge_type=fast-forward, upstream fe5ec881d6a8)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -154,6 +154,8 @@ Repository: zhaosiqi9/edgetunnel
 Upstream: cmliu/edgetunnel
 Default branch: main
 Candidate branches: main, master, dev
+RETRY: mergeUpstream zhaosiqi9/edgetunnel@main failed (HTTP 500 Unexpected end of JSON input); attempt 1/3, retrying in 2000ms
+RETRY: mergeUpstream zhaosiqi9/edgetunnel@main failed (HTTP 504 We couldn't respond to your request in time. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 2/3, retrying in 4000ms
 CONFLICT: main (diverged; manual resolution required)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
@@ -316,7 +318,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream 26adc49195ea)
-SYNCED: dev (merge_type=fast-forward, upstream adcd5d8264e7)
+SYNCED: dev (merge_type=fast-forward, upstream 595664d47b5d)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +336,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream aec29472fdf2)
+SYNCED: main (merge_type=merge, upstream 9656493b149e)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -354,8 +356,8 @@ Repository: zhaosiqi9/ponytail
 Upstream: DietrichGebert/ponytail
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream d8e53ca78622)
-UP-TO-DATE: master (upstream d8e53ca78622)
+SYNCED: main (merge_type=fast-forward, upstream 542ac6b59d2a)
+UP-TO-DATE: master (upstream 542ac6b59d2a)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -667,5 +669,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 83
 Branches failed: 0
-Finished: 2026-12-12T23:02:12.450Z
+Finished: 2026-12-13T00:02:41.114Z
 ================================================================
