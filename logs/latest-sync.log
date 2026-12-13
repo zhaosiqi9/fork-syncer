@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-13T05:00:14.211Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/49069382839
+Started: 2026-12-13T06:00:13.639Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/49074386623
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream 269b764f4593)
-SYNCED: dev (merge_type=fast-forward, upstream 753ea450cb29)
+UP-TO-DATE: dev (upstream 753ea450cb29)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -354,7 +354,7 @@ Repository: zhaosiqi9/ponytail
 Upstream: DietrichGebert/ponytail
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 5cc613617728)
+UP-TO-DATE: main (upstream 5cc613617728)
 UP-TO-DATE: master (upstream 5cc613617728)
 SKIP: dev (not present upstream)
 
@@ -534,8 +534,8 @@ Repository: zhaosiqi9/Windows-MCP
 Upstream: CursorTouch/Windows-MCP
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream c6ac82065379)
-UP-TO-DATE: master (upstream c6ac82065379)
+SYNCED: main (merge_type=fast-forward, upstream d9b2de00097c)
+UP-TO-DATE: master (upstream d9b2de00097c)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 2
+Branches synced: 1
 Branches created: 0
-Branches up-to-date: 92
+Branches up-to-date: 93
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 83
 Branches failed: 0
-Finished: 2026-12-13T05:02:06.761Z
+Finished: 2026-12-13T06:02:04.862Z
 ================================================================
