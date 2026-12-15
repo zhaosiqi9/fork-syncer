@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-15T04:00:12.529Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/49459473594
+Started: 2026-12-15T05:00:28.938Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/49467438195
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -10,16 +10,15 @@ Forks found: 63
 ================================================================
 Repository: zhaosiqi9/bb-browser
 ================================================================
-Upstream: epiral/bb-browser
-Default branch: main
-Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 7975dc74b3f6)
-UP-TO-DATE: master (upstream 7975dc74b3f6)
-SKIP: dev (not present upstream)
+RETRY: getRepo zhaosiqi9/bb-browser failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 1/3, retrying in 2000ms
+RETRY: getRepo zhaosiqi9/bb-browser failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 2/3, retrying in 4000ms
+FAILED: cannot fetch repository detail: HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.
 
 ================================================================
 Repository: zhaosiqi9/book_basic
 ================================================================
+RETRY: getRepo zhaosiqi9/book_basic failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 1/3, retrying in 2000ms
+RETRY: getRepo zhaosiqi9/book_basic failed (HTTP 503 No server is currently available to service your request. Sorry about that. Please try resubmitting your request and contact us if the problem persists.); attempt 2/3, retrying in 4000ms
 Upstream: 3masterplus/book
 Default branch: master
 Candidate branches: main, master, dev
@@ -194,7 +193,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 1faf221ccc99)
+SYNCED: main (merge_type=fast-forward, upstream 002fe961b545)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -315,8 +314,8 @@ Upstream: code-yeongyu/oh-my-openagent
 Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream b3c6af77cd69)
-SYNCED: dev (merge_type=fast-forward, upstream 2253abb938e2)
+SYNCED: master (merge_type=fast-forward, upstream c305c5d3bcba)
+UP-TO-DATE: dev (upstream 2253abb938e2)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +333,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 63be138404d2)
+SYNCED: main (merge_type=merge, upstream 296714522a71)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -647,10 +646,10 @@ Processed: 63
 Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
-Repository failed: 0
+Repository failed: 1
 Branches synced: 3
 Branches created: 0
-Branches up-to-date: 91
+Branches up-to-date: 89
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -665,7 +664,7 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel@main (diverged; manual resolution required)
   - zhaosiqi9/workbuddy2api-panel@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
-Branches skipped: 83
+Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-15T04:02:21.730Z
+Finished: 2026-12-15T05:03:15.667Z
 ================================================================
