@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-16T22:00:13.153Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/49915479642
+Started: 2026-12-16T23:00:17.242Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/49926779239
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -76,7 +76,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 1961fbe95a16)
 UP-TO-DATE: master (upstream 1961fbe95a16)
-SYNCED: dev (merge_type=fast-forward, upstream c9e51e17e586)
+UP-TO-DATE: dev (upstream c9e51e17e586)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -194,7 +194,7 @@ Repository: zhaosiqi9/halo
 Upstream: halo-dev/halo
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 5779d175b81f)
+UP-TO-DATE: main (upstream 5779d175b81f)
 CONFLICT: master (diverged; manual resolution required)
 SKIP: dev (not present upstream)
 
@@ -285,7 +285,7 @@ Upstream: maotoumao/MusicFree
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 12db90f51086)
+UP-TO-DATE: master (upstream 12db90f51086)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -315,8 +315,8 @@ Upstream: code-yeongyu/oh-my-openagent
 Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 567b696e2703)
-SYNCED: dev (merge_type=fast-forward, upstream 8a19866b0cbc)
+UP-TO-DATE: master (upstream 567b696e2703)
+SYNCED: dev (merge_type=fast-forward, upstream b3f62a3546db)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 875af21c93da)
+SYNCED: main (merge_type=merge, upstream 7bd9572b603b)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -344,7 +344,7 @@ Repository: zhaosiqi9/pebrel
 Upstream: Kuddev/pebrel
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 97a377791e3d)
+UP-TO-DATE: main (upstream 97a377791e3d)
 UP-TO-DATE: master (upstream 97a377791e3d)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 0a8b2818e755)
-UP-TO-DATE: master (upstream 0a8b2818e755)
+SYNCED: main (merge_type=fast-forward, upstream 8b695768ee20)
+UP-TO-DATE: master (upstream 8b695768ee20)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -624,7 +624,7 @@ Repository: zhaosiqi9/xsime
 Upstream: scholay-xsime/xsime
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 9e7c5daecdbc)
+UP-TO-DATE: main (upstream 9e7c5daecdbc)
 UP-TO-DATE: master (upstream 9e7c5daecdbc)
 SKIP: dev (not present upstream)
 
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 9
+Branches synced: 3
 Branches created: 0
-Branches up-to-date: 86
+Branches up-to-date: 92
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-16T22:02:49.918Z
+Finished: 2026-12-16T23:02:28.906Z
 ================================================================
