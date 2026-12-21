@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-21T07:00:32.256Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/50747480096
+Started: 2026-12-21T08:00:17.682Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/50755983529
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -176,7 +176,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 2240a0a7920f)
 UP-TO-DATE: master (upstream 2240a0a7920f)
-SYNCED: dev (merge_type=fast-forward, upstream 95974045aed1)
+SYNCED: dev (merge_type=fast-forward, upstream 11b2ea7f27bf)
 
 ================================================================
 Repository: zhaosiqi9/fork-sync
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream 47bb0e9d7698)
-SYNCED: dev (merge_type=fast-forward, upstream ea080e3f11a8)
+SYNCED: dev (merge_type=fast-forward, upstream 5ec19f129802)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 67783ea743ee)
+SYNCED: main (merge_type=merge, upstream 49d4aa0ff0ba)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-21T07:02:54.309Z
+Finished: 2026-12-21T08:02:23.931Z
 ================================================================
