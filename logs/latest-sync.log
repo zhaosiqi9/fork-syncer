@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-23T01:00:15.131Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51213897369
+Started: 2026-12-23T02:00:16.550Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51223721284
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -285,7 +285,7 @@ Upstream: maotoumao/MusicFree
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream 1df95f093cc9)
+SYNCED: master (merge_type=fast-forward, upstream 747b0464d4f7)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream 47bb0e9d7698)
-SYNCED: dev (merge_type=fast-forward, upstream a5e2de96da8b)
+UP-TO-DATE: dev (upstream a5e2de96da8b)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream df912c01d762)
+SYNCED: main (merge_type=merge, upstream 76570435c67d)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 2b9fe9d594b9)
-UP-TO-DATE: master (upstream 2b9fe9d594b9)
+SYNCED: main (merge_type=fast-forward, upstream 010226079946)
+UP-TO-DATE: master (upstream 010226079946)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-23T01:02:17.674Z
+Finished: 2026-12-23T02:02:24.886Z
 ================================================================
