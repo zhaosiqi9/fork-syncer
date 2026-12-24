@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-24T08:00:18.678Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51541045633
+Started: 2026-12-24T09:00:20.565Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51550839158
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -76,7 +76,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 37d9d984683e)
 UP-TO-DATE: master (upstream 37d9d984683e)
-SYNCED: dev (merge_type=fast-forward, upstream 6698ffde781e)
+UP-TO-DATE: dev (upstream 6698ffde781e)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -174,9 +174,9 @@ Repository: zhaosiqi9/ego-lite
 Upstream: citrolabs/ego-lite
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 2240a0a7920f)
-UP-TO-DATE: master (upstream 2240a0a7920f)
-UP-TO-DATE: dev (upstream 80ada7a1203c)
+SYNCED: main (merge_type=fast-forward, upstream cdaf041799eb)
+UP-TO-DATE: master (upstream cdaf041799eb)
+SYNCED: dev (merge_type=fast-forward, upstream cb2a1193434f)
 
 ================================================================
 Repository: zhaosiqi9/fork-sync
@@ -204,7 +204,7 @@ Repository: zhaosiqi9/hello-algo
 Upstream: krahets/hello-algo
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 5dcf882ef4a2)
+UP-TO-DATE: main (upstream 5dcf882ef4a2)
 UP-TO-DATE: master (upstream 5dcf882ef4a2)
 SKIP: dev (not present upstream)
 
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream a644ce06a64b)
-SYNCED: dev (merge_type=fast-forward, upstream 621454450508)
+SYNCED: dev (merge_type=fast-forward, upstream 125b1142d254)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -324,8 +324,8 @@ Repository: zhaosiqi9/open-design
 Upstream: nexu-io/open-design
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 10d141209258)
-UP-TO-DATE: master (upstream 10d141209258)
+SYNCED: main (merge_type=fast-forward, upstream 9b62052db123)
+UP-TO-DATE: master (upstream 9b62052db123)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream f2c745f40e64)
+SYNCED: main (merge_type=merge, upstream a3fe5c0207cc)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream f5deaf2d3b84)
-UP-TO-DATE: master (upstream f5deaf2d3b84)
+SYNCED: main (merge_type=fast-forward, upstream eb420fbb5d6b)
+UP-TO-DATE: master (upstream eb420fbb5d6b)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -534,8 +534,8 @@ Repository: zhaosiqi9/Windows-MCP
 Upstream: CursorTouch/Windows-MCP
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 66fba53f2cf1)
-UP-TO-DATE: master (upstream 66fba53f2cf1)
+SYNCED: main (merge_type=fast-forward, upstream 91f5e1b06dc2)
+UP-TO-DATE: master (upstream 91f5e1b06dc2)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -574,7 +574,7 @@ Repository: zhaosiqi9/workbuddy2api-panel2
 Upstream: misakano7545/workbuddy2api-panel
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 3575e8d07865)
+SYNCED: main (merge_type=merge, upstream d6e66313d3e8)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -624,7 +624,7 @@ Repository: zhaosiqi9/xsime
 Upstream: scholay-xsime/xsime
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 3993549f6824)
+UP-TO-DATE: main (upstream 3993549f6824)
 UP-TO-DATE: master (upstream 3993549f6824)
 SKIP: dev (not present upstream)
 
@@ -634,8 +634,8 @@ Repository: zhaosiqi9/ZeroLaunch-rs
 Upstream: ghost-him/ZeroLaunch-rs
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 132d60c14fe7)
-UP-TO-DATE: master (upstream 132d60c14fe7)
+SYNCED: main (merge_type=fast-forward, upstream 63def26b5c8a)
+UP-TO-DATE: master (upstream 63def26b5c8a)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 7
+Branches synced: 9
 Branches created: 0
-Branches up-to-date: 88
+Branches up-to-date: 86
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-24T08:02:15.487Z
+Finished: 2026-12-24T09:02:46.639Z
 ================================================================
