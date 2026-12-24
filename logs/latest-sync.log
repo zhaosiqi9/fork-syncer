@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-24T13:00:17.581Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51590129099
+Started: 2026-12-24T22:00:35.141Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51674459037
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -34,7 +34,7 @@ Upstream: byrwiki/byrwiki
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream 78aa90ecb875)
+SYNCED: master (merge_type=fast-forward, upstream 8c272f8b5e77)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -174,7 +174,7 @@ Repository: zhaosiqi9/ego-lite
 Upstream: citrolabs/ego-lite
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 98d33c9de9d3)
+UP-TO-DATE: main (upstream 98d33c9de9d3)
 UP-TO-DATE: master (upstream 98d33c9de9d3)
 UP-TO-DATE: dev (upstream cb2a1193434f)
 
@@ -204,8 +204,8 @@ Repository: zhaosiqi9/hello-algo
 Upstream: krahets/hello-algo
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream a432e50a7788)
-UP-TO-DATE: master (upstream a432e50a7788)
+SYNCED: main (merge_type=fast-forward, upstream c173ca25813e)
+UP-TO-DATE: master (upstream c173ca25813e)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -285,7 +285,7 @@ Upstream: maotoumao/MusicFree
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream e9ae6fe50e53)
+SYNCED: master (merge_type=fast-forward, upstream 12588c8cd587)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -316,7 +316,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream a644ce06a64b)
-UP-TO-DATE: dev (upstream ed1cc488ea59)
+SYNCED: dev (merge_type=fast-forward, upstream 13d5daea7a0b)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -324,8 +324,8 @@ Repository: zhaosiqi9/open-design
 Upstream: nexu-io/open-design
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 9b62052db123)
-UP-TO-DATE: master (upstream 9b62052db123)
+SYNCED: main (merge_type=fast-forward, upstream d135716440d3)
+UP-TO-DATE: master (upstream d135716440d3)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 53e7aa24c15e)
+SYNCED: main (merge_type=merge, upstream dfc04dd82211)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -344,8 +344,8 @@ Repository: zhaosiqi9/pebrel
 Upstream: Kuddev/pebrel
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 83e1b1bfd2f7)
-UP-TO-DATE: master (upstream 83e1b1bfd2f7)
+SYNCED: main (merge_type=fast-forward, upstream e361c0fc039c)
+UP-TO-DATE: master (upstream e361c0fc039c)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 495a427b1ae3)
-UP-TO-DATE: master (upstream 495a427b1ae3)
+SYNCED: main (merge_type=fast-forward, upstream fc9be8162b16)
+UP-TO-DATE: master (upstream fc9be8162b16)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -514,8 +514,8 @@ Repository: zhaosiqi9/webrtc
 Upstream: pion/webrtc
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 3dff2549240d)
-SYNCED: master (merge_type=fast-forward, upstream 3dff2549240d)
+UP-TO-DATE: main (upstream 3dff2549240d)
+UP-TO-DATE: master (upstream 3dff2549240d)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -534,8 +534,8 @@ Repository: zhaosiqi9/Windows-MCP
 Upstream: CursorTouch/Windows-MCP
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 6955c32909ff)
-UP-TO-DATE: master (upstream 6955c32909ff)
+SYNCED: main (merge_type=fast-forward, upstream 0490ca950105)
+UP-TO-DATE: master (upstream 0490ca950105)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -624,8 +624,8 @@ Repository: zhaosiqi9/xsime
 Upstream: scholay-xsime/xsime
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 405e35ab959f)
-UP-TO-DATE: master (upstream 405e35ab959f)
+SYNCED: main (merge_type=fast-forward, upstream ee7dd3ac558c)
+UP-TO-DATE: master (upstream ee7dd3ac558c)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -648,9 +648,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 7
+Branches synced: 10
 Branches created: 0
-Branches up-to-date: 88
+Branches up-to-date: 85
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-24T13:02:23.415Z
+Finished: 2026-12-24T22:03:00.335Z
 ================================================================
