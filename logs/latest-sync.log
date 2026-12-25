@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-25T10:00:19.380Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51766964251
+Started: 2026-12-25T11:00:29.786Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51774351264
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -76,7 +76,7 @@ Default branch: main
 Candidate branches: main, master, dev
 UP-TO-DATE: main (upstream 37d9d984683e)
 UP-TO-DATE: master (upstream 37d9d984683e)
-SYNCED: dev (merge_type=fast-forward, upstream 48dd696e0a54)
+UP-TO-DATE: dev (upstream 48dd696e0a54)
 
 ================================================================
 Repository: zhaosiqi9/DiPlay
@@ -315,8 +315,8 @@ Upstream: code-yeongyu/oh-my-openagent
 Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream 3b695f27e88c)
-UP-TO-DATE: dev (upstream 2df0842a0e8c)
+SYNCED: master (merge_type=fast-forward, upstream 21e2dc7adf4e)
+SYNCED: dev (merge_type=fast-forward, upstream b085a311dc10)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,7 +334,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 7ebe78434d5b)
+SYNCED: main (merge_type=merge, upstream 0ce1bdc5a9ea)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -384,8 +384,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 9115cbefe6ba)
-UP-TO-DATE: master (upstream 9115cbefe6ba)
+SYNCED: main (merge_type=fast-forward, upstream ae7f82747b22)
+UP-TO-DATE: master (upstream ae7f82747b22)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -464,8 +464,8 @@ Repository: zhaosiqi9/trae2api-hub
 Upstream: shuishuipingan/trae2api-hub
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream b62a9f3e0d5f)
-UP-TO-DATE: master (upstream b62a9f3e0d5f)
+SYNCED: main (merge_type=fast-forward, upstream d53da8a73b85)
+UP-TO-DATE: master (upstream d53da8a73b85)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -534,7 +534,7 @@ Repository: zhaosiqi9/Windows-MCP
 Upstream: CursorTouch/Windows-MCP
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 0ca4c3bacf54)
+UP-TO-DATE: main (upstream 0ca4c3bacf54)
 UP-TO-DATE: master (upstream 0ca4c3bacf54)
 SKIP: dev (not present upstream)
 
@@ -624,7 +624,7 @@ Repository: zhaosiqi9/xsime
 Upstream: scholay-xsime/xsime
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream 13c352d9be0e)
+UP-TO-DATE: main (upstream 13c352d9be0e)
 UP-TO-DATE: master (upstream 13c352d9be0e)
 SKIP: dev (not present upstream)
 
@@ -667,5 +667,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 82
 Branches failed: 0
-Finished: 2026-12-25T10:02:33.595Z
+Finished: 2026-12-25T11:02:22.504Z
 ================================================================
