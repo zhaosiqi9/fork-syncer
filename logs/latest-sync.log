@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-26T09:00:21.545Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51925156020
+Started: 2026-12-26T10:00:17.673Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/51931606954
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -224,8 +224,8 @@ Repository: zhaosiqi9/jailbreaks
 Upstream: togg53192-cmd/jailbreaks
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 075c5597a545)
-UP-TO-DATE: master (upstream 075c5597a545)
+SYNCED: main (merge_type=fast-forward, upstream a9702a2b7ccd)
+UP-TO-DATE: master (upstream a9702a2b7ccd)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -325,8 +325,8 @@ Upstream: code-yeongyu/oh-my-openagent
 Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream f65fd9f134cf)
-SYNCED: dev (merge_type=fast-forward, upstream 122b3fe5520d)
+UP-TO-DATE: master (upstream f65fd9f134cf)
+SYNCED: dev (merge_type=fast-forward, upstream c3254fdb7733)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -344,7 +344,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream d813dc14150f)
+UP-TO-DATE: main (upstream d813dc14150f)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -404,8 +404,8 @@ Repository: zhaosiqi9/rea
 Upstream: morluto/rea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=fast-forward, upstream eec83206ede0)
-UP-TO-DATE: master (upstream eec83206ede0)
+SYNCED: main (merge_type=fast-forward, upstream 2469e90dfe22)
+UP-TO-DATE: master (upstream 2469e90dfe22)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -668,9 +668,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 4
+Branches synced: 3
 Branches created: 0
-Branches up-to-date: 95
+Branches up-to-date: 96
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -687,5 +687,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 84
 Branches failed: 0
-Finished: 2026-12-26T09:02:18.278Z
+Finished: 2026-12-26T10:02:37.644Z
 ================================================================
