@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-31T07:00:16.645Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/52919949473
+Started: 2026-12-31T08:00:31.455Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/52927650329
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -335,8 +335,8 @@ Upstream: code-yeongyu/oh-my-openagent
 Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream 97802f83b1ce)
-UP-TO-DATE: dev (upstream 60d3cfa5f412)
+SYNCED: master (merge_type=fast-forward, upstream 3d8ac523e8b8)
+SYNCED: dev (merge_type=fast-forward, upstream 576ebc9c2898)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -354,7 +354,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream ed95d0b5936c)
+SYNCED: main (merge_type=merge, upstream bf46944893d9)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -485,7 +485,7 @@ Upstream: xinggaoya/sing-box-windows
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-UP-TO-DATE: master (upstream f7888f351363)
+SYNCED: master (merge_type=fast-forward, upstream 67885099ad3b)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -688,9 +688,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 1
+Branches synced: 4
 Branches created: 0
-Branches up-to-date: 101
+Branches up-to-date: 98
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -707,5 +707,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 87
 Branches failed: 0
-Finished: 2026-12-31T07:02:10.512Z
+Finished: 2026-12-31T08:02:56.360Z
 ================================================================
