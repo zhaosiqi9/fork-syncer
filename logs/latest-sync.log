@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2026-12-31T02:00:16.540Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/52882860221
+Started: 2026-12-31T03:00:19.375Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/52890458026
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -325,8 +325,8 @@ Upstream: code-yeongyu/oh-my-openagent
 Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 97802f83b1ce)
-UP-TO-DATE: dev (upstream 63b2ddcd447a)
+UP-TO-DATE: master (upstream 97802f83b1ce)
+SYNCED: dev (merge_type=fast-forward, upstream 141a9cad9fdc)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -334,8 +334,8 @@ Repository: zhaosiqi9/open-design
 Upstream: nexu-io/open-design
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream aab2390249f4)
-UP-TO-DATE: master (upstream aab2390249f4)
+SYNCED: main (merge_type=fast-forward, upstream a7ee05111755)
+UP-TO-DATE: master (upstream a7ee05111755)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -344,7 +344,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream 18a9a20846e9)
+SYNCED: main (merge_type=merge, upstream fd2b80679261)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -354,8 +354,8 @@ Repository: zhaosiqi9/pebrel
 Upstream: Kuddev/pebrel
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 0de356717275)
-UP-TO-DATE: master (upstream 0de356717275)
+SYNCED: main (merge_type=fast-forward, upstream f6a5f231d7bf)
+UP-TO-DATE: master (upstream f6a5f231d7bf)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -654,8 +654,8 @@ Repository: zhaosiqi9/xsime
 Upstream: scholay-xsime/xsime
 Default branch: main
 Candidate branches: main, master, dev
-UP-TO-DATE: main (upstream 60b7eee97161)
-UP-TO-DATE: master (upstream 60b7eee97161)
+SYNCED: main (merge_type=fast-forward, upstream 3a5ecaaa5783)
+UP-TO-DATE: master (upstream 3a5ecaaa5783)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -678,9 +678,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 2
+Branches synced: 5
 Branches created: 0
-Branches up-to-date: 99
+Branches up-to-date: 96
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -697,5 +697,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 85
 Branches failed: 0
-Finished: 2026-12-31T02:02:16.004Z
+Finished: 2026-12-31T03:02:36.063Z
 ================================================================
