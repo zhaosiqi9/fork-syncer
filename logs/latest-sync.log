@@ -1,6 +1,6 @@
 GITHUB FORK AUTO SYNC (main/master/dev)
-Started: 2027-01-02T08:00:13.093Z
-Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/53269367870
+Started: 2027-01-02T09:00:14.205Z
+Workflow run: https://github.com/zhaosiqi9/fork-syncer/actions/runs/53275464883
 Policy: create missing fork branches from upstream; never force-push; never delete branches.
 
 Authenticated GitHub user: zhaosiqi9
@@ -155,7 +155,7 @@ Upstream: kingcharleslzy-ai/dsh-purge
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream 681bf8e281a0)
+UP-TO-DATE: master (upstream 681bf8e281a0)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -336,7 +336,7 @@ Default branch: dev
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
 UP-TO-DATE: master (upstream 774fcad866f5)
-SYNCED: dev (merge_type=fast-forward, upstream f37775528404)
+SYNCED: dev (merge_type=fast-forward, upstream 5d2b282e812f)
 
 ================================================================
 Repository: zhaosiqi9/open-design
@@ -354,7 +354,7 @@ Repository: zhaosiqi9/openidea
 Upstream: l0ng-ai/openidea
 Default branch: main
 Candidate branches: main, master, dev
-SYNCED: main (merge_type=merge, upstream ec54cee34b4d)
+UP-TO-DATE: main (upstream ec54cee34b4d)
 CONFLICT: master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 SKIP: dev (not present upstream)
 
@@ -485,7 +485,7 @@ Upstream: xinggaoya/sing-box-windows
 Default branch: master
 Candidate branches: main, master, dev
 SKIP: main (not present upstream)
-SYNCED: master (merge_type=fast-forward, upstream fbb2298412a3)
+UP-TO-DATE: master (upstream fbb2298412a3)
 SKIP: dev (not present upstream)
 
 ================================================================
@@ -688,9 +688,9 @@ Archived: 0
 Parent unavailable: 0
 Repository skipped: 0
 Repository failed: 0
-Branches synced: 4
+Branches synced: 1
 Branches created: 0
-Branches up-to-date: 98
+Branches up-to-date: 101
 Branch conflicts: 13
   - zhaosiqi9/crmeb_java@master (diverged; manual resolution required)
   - zhaosiqi9/DiPlay@main (diverged; manual resolution required)
@@ -707,5 +707,5 @@ Branch conflicts: 13
   - zhaosiqi9/workbuddy2api-panel2@master (not fast-forwardable: Reference does not exist; merge-upstream: Branch not found)
 Branches skipped: 87
 Branches failed: 0
-Finished: 2027-01-02T08:02:38.799Z
+Finished: 2027-01-02T09:02:29.933Z
 ================================================================
